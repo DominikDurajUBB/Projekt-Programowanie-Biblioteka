@@ -1,0 +1,23 @@
+﻿<Window x:Class="Biblioteka.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Logowanie"
+        Height="220"
+        Width="350">
+
+    <Grid Margin="20">
+
+        <StackPanel>
+            <TextBlock Text="Zaloguj się" Margin="0,0,0,10"/>
+
+            <TextBox x:Name="TxtRola"
+                     Height="30"
+                     Margin="0,0,0,20"/>
+
+            <Button Content="Zaloguj"
+                    Height="35"
+                    Click="Zaloguj_Click"/>
+        </StackPanel>
+
+    </Grid>
+</Window>
